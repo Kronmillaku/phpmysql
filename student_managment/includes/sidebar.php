@@ -1,21 +1,21 @@
 
 <aside class="sidebar">
 
-    <a href="/student_management/dashboard.php" class="brand">
+    <a href="/phpmysql/student_managment/dashboard.php" class="brand">
         Student<span>Hub</span>
     </a>
 
     <div class="menu-label">MAIN MENU</div>
 
-    <a href="/student_management/dashboard.php" class="side-link">
+    <a href="/phpmysql/student_managment/dashboard.php" class="side-link">
         ▦ Dashboard
     </a>
 
-    <a href="/student_management/students/view.php" class="side-link">
+    <a href="/phpmysql/student_managment/students/view.php" class="side-link">
         ♙ Students
     </a>
 
-    <a href="/student_management/students/add.php" class="side-link">
+    <a href="/phpmysql/student_managment/students/add.php" class="side-link">
         + Add Student
     </a>
 
@@ -29,8 +29,7 @@
             <small>Administrator</small>
         </div>
 
-        <a href="/student_management/auth/logout.php"
-           class="side-link logout">
+        <a href="/phpmysql/student_managment/auth/logout.php" class="side-link logout">
             Logout
         </a>
 
