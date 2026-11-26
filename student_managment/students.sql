@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.3
+-- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 26, 2026 at 02:35 PM
--- Server version: 10.11.19-MariaDB
--- PHP Version: 8.3.37
+-- Generation Time: Nov 26, 2026 at 07:05 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.0.30
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -42,7 +42,8 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `first_name`, `last_name`, `email`, `phone`, `course`, `created_at`) VALUES
-(2, 'art', 'millaku', 'artmillaku@gmail.com', '0433333234', 'Matematik', '2026-11-26 13:34:27');
+(2, 'art', 'millaku', 'artmillaku@gmail.com', '0433333234', 'Matematik', '2026-11-26 13:34:27'),
+(3, 'eris', 'sheqiri', 'esh@gmail.com', '01111111', 'bujqesi', '2026-11-26 17:20:46');
 
 --
 -- Indexes for dumped tables
@@ -63,7 +64,7 @@ ALTER TABLE `students`
 -- AUTO_INCREMENT for table `students`
 --
 ALTER TABLE `students`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
