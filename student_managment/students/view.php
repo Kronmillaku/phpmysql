@@ -86,8 +86,7 @@ require __DIR__ . "/../includes/sidebar.php";
                 <thead>
                     <tr>
                         <th>ID</th>
-                        <th>First Name</th>
-                        <th>Last Name</th>
+                        <th>Student Name</th>
                         <th>Email</th>
                         <th>Phone</th>
                         <th>Course</th>
@@ -103,9 +102,12 @@ require __DIR__ . "/../includes/sidebar.php";
 
                         <td><?= (int)$student["id"] ?></td>
 
-                        <td><?= e($student["first_name"]) ?></td>
-
-                        <td><?= e($student["last_name"]) ?></td>
+                       <td colspan="2">
+    <a href="profile.php?id=<?= (int)$student['id'] ?>"
+       class="student-link">
+        <?= e($student["first_name"] . " " . $student["last_name"]) ?>
+    </a>
+</td>
 
                         <td><?= e($student["email"]) ?></td>
 
@@ -162,3 +164,4 @@ require __DIR__ . "/../includes/sidebar.php";
 </main>
 
 <?php require __DIR__ . "/../includes/footer.php"; ?>
+
